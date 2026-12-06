@@ -1,0 +1,6 @@
+__pycache__/
+world/
+*.npz
+*.npy
+*.png
+*.log
