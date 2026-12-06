@@ -1,0 +1,7 @@
+__pycache__/
+world/
+*.npz
+*.npy
+*.png
+*.log
+planet_store/
