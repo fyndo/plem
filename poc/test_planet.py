@@ -7,7 +7,7 @@ import lem_graph
 
 T, N, STEPS = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3])
 PP = dict(K=2e-5, m=0.5, D=0.01, dt=2e4, hl=1.5)
-path = "/tmp/claude-0/s/618170570414/scratchpad/planet_test"
+path = "planet_store/planet_test"
 shutil.rmtree(path, ignore_errors=True)
 pl = Planet(T, N, path, Continents(), PP, workers=4)
 G = pl.G

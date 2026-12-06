@@ -4,7 +4,7 @@ import numpy as np
 from planet import Planet, Continents
 
 T, N, STEPS, W = (int(a) for a in sys.argv[1:5])
-path = f"/tmp/claude-0/s/618170570414/scratchpad/planet_{T}_{N}_{W}"
+path = f"planet_store/planet_{T}_{N}_{W}"
 shutil.rmtree(path, ignore_errors=True)
 t0 = time.time()
 pl = Planet(T, N, path, Continents(), dict(K=2e-5, m=0.5, D=0.01, dt=2e4, hl=1.5), workers=W)

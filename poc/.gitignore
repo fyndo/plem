@@ -4,3 +4,4 @@ world/
 *.npy
 *.png
 *.log
+planet_store/
